@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Pregunta especial</title>
+
+<style>
+
+body{
+background-color:#ffe6f0;
+text-align:center;
+font-family:Arial;
+margin-top:100px;
+}
+
+button{
+font-size:20px;
+padding:15px 30px;
+margin:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#si{
+background-color:#ff4d6d;
+color:white;
+}
+
+#no{
+background-color:gray;
+color:white;
+position:absolute;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>¿Tenemos una bendición? ❤️</h1>
+
+<button id="si">Sí</button>
+<button id="no">No</button>
+
+<script>
+
+document.getElementById("si").onclick=function(){
+alert("Sabía que dirías que sí ❤️");
+}
+
+var botonNo=document.getElementById("no");
+
+botonNo.onmouseover=function(){
+botonNo.style.top=Math.random()*400+"px";
+botonNo.style.left=Math.random()*400+"px";
+}
+
+</script>
+
+</body>
+</html>
